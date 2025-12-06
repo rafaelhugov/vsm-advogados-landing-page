@@ -1,16 +1,357 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VMS Vasconcelos Advogados - Excelência Jurídica</title>
+    <meta name="description" content="Excelência jurídica com atuação nacional. Transparência e atuação estratégica.">
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-    <title>VMS - Vasconcelos Advogados</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div className="app">
+        
+        <!-- Header -->
+        <header class="header" id="header">
+            <div class="container header-container">
+                <a href="#home" class="logo-wrapper">
+                    <div class="logo">
+                        <img src="assets/images/header_logo_new.png" alt="VMS Advogados">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">VASCONCELOS</span>
+                        <span class="logo-subtitle">ADVOGADOS</span>
+                    </div>
+                </a>
+
+                <nav class="nav" id="nav-menu">
+                    <ul class="nav-list">
+                        <li><a href="#about" class="nav-link">Sobre</a></li>
+                        <li><a href="#practices" class="nav-link">Áreas de Atuação</a></li>
+                        <li><a href="#differentials" class="nav-link">Diferenciais</a></li>
+                        <li><a href="#contact" class="nav-link">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="https://wa.me/5594981019253" target="_blank" class="btn btn-gold whatsapp-btn">
+                        <i data-lucide="phone" style="margin-right: 8px; width: 18px;"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i data-lucide="menu" color="#fff" size="24"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-bg" style="background-image: url('assets/images/hero_bg_justice.jpg');"></div>
+
+            <div class="container hero-content">
+                <div class="hero-logo-wrapper">
+                    <img src="assets/images/uploaded_image_0_1764980792155.png" alt="VMS Logo" class="hero-logo">
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="text-gradient-gold">Excelência Jurídica</span> <br />
+                    Transparência e Atuação Estratégica
+                </h1>
+
+                <p class="hero-subtitle">
+                    Comprometidos com a defesa dos seus direitos através de soluções eficazes e atendimento humanizado.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5594981019253" class="btn btn-gold">
+                        Falar com Advogado
+                        <i data-lucide="chevron-right" style="margin-left: 5px; width: 16px;"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline-gold">
+                        Solicitar Consulta
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about">
+            <div class="container about-container">
+
+                <div class="about-text">
+                    <h4 class="section-label text-gradient-gold">SOBRE NÓS</h4>
+                    <h2 class="section-title">Comprometimento e Excelência na Advocacia</h2>
+                    <p class="about-description">
+                        O escritório <strong>VMS – Vasconcelos Advogados</strong> atua com foco na defesa intransigente dos direitos de seus clientes.
+                        Nossa trajetória é marcada pela ética, estratégia jurídica personalizada e um profundo conhecimento das leis.
+                    </p>
+                    <p class="about-description">
+                        Entendemos que cada caso é único. Por isso, oferecemos um atendimento humanizado,
+                        buscando sempre as soluções mais eficazes e ágeis para suas demandas jurídicas.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i data-lucide="shield" class="feature-icon" size="24"></i>
+                            <div>
+                                <h5>Ética e Transparência</h5>
+                                <p>Relação de confiança absoluta com o cliente.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i data-lucide="book-open" class="feature-icon" size="24"></i>
+                            <div>
+                                <h5>Conhecimento Profundo</h5>
+                                <p>Atualização constante nas diversas áreas do Direito.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image-wrapper">
+                    <div class="about-image-bg"></div>
+                    <img src="assets/images/hero_bg_justice.jpg" alt="Lady Justice" class="about-image">
+                    <div class="about-badge">
+                        <div class="badge-icon-wrapper">
+                            <i data-lucide="shield" size="32" color="#C69C6D"></i>
+                        </div>
+                        <span class="badge-text" style="font-size: 0.9rem; margin-top: 5px;">Excelência Jurídica</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Areas -->
+        <section id="practices" class="practices">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h4 class="section-label text-gradient-gold">O QUE FAZEMOS</h4>
+                    <h2 class="section-title">Áreas de Atuação</h2>
+                    <div class="separator-gold"></div>
+                </div>
+
+                <div class="areas-grid">
+                    <!-- Civil -->
+                    <div class="area-card">
+                        <div class="icon-wrapper">
+                            <i data-lucide="scale" size="40" stroke-width="1.5"></i>
+                        </div>
+                        <h3>Direito Civil</h3>
+                        <p>Contratos, responsabilidade civil, família e sucessões.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <!-- Trabalhista -->
+                    <div class="area-card">
+                        <div class="icon-wrapper">
+                            <i data-lucide="briefcase" size="40" stroke-width="1.5"></i>
+                        </div>
+                        <h3>Direito Trabalhista</h3>
+                        <p>Defesa de direitos trabalhistas e assessoria empresarial.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <!-- Consultoria -->
+                    <div class="area-card">
+                        <div class="icon-wrapper">
+                            <i data-lucide="shield-check" size="40" stroke-width="1.5"></i>
+                        </div>
+                        <h3>Consultoria Jurídica</h3>
+                        <p>Prevenção de litígios e análise de riscos.</p>
+                        <div class="card-border"></div>
+                    </div>
+                    <!-- Consumidor -->
+                    <div class="area-card">
+                        <div class="icon-wrapper">
+                            <i data-lucide="users" size="40" stroke-width="1.5"></i>
+                        </div>
+                        <h3>Direito do Consumidor</h3>
+                        <p>Relações de consumo e defesa contra abusos.</p>
+                        <div class="card-border"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Differentials -->
+        <section id="differentials" class="differentials">
+            <div class="container">
+                <h2 class="section-title text-center text-white">Nossos Diferenciais</h2>
+
+                <div class="diff-grid">
+                    <div class="diff-item">
+                        <div class="diff-icon-circle">
+                            <i data-lucide="user-check" size="32"></i>
+                        </div>
+                        <h3>Atendimento Personalizado</h3>
+                        <p>Cada cliente é único. Desenvolvemos estratégias sob medida para o seu caso.</p>
+                    </div>
+                    <div class="diff-item">
+                        <div class="diff-icon-circle">
+                            <i data-lucide="award" size="32"></i>
+                        </div>
+                        <h3>Excelência Técnica</h3>
+                        <p>Equipe altamente qualificada e em constante atualização jurídica.</p>
+                    </div>
+                    <div class="diff-item">
+                        <div class="diff-icon-circle">
+                            <i data-lucide="clock" size="32"></i>
+                        </div>
+                        <h3>Agilidade e Eficiência</h3>
+                        <p>Foco em resultados rápidos através de uma atuação proativa e estratégica.</p>
+                    </div>
+                    <div class="diff-item">
+                        <div class="diff-icon-circle">
+                            <i data-lucide="message-square" size="32"></i>
+                        </div>
+                        <h3>Comunicação Transparente</h3>
+                        <p>Mantemos você informado sobre cada etapa do seu processo de forma clara.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Locations -->
+        <section class="locations">
+            <div class="locations-overlay"></div>
+            <div class="container locations-container">
+                <div class="locations-header">
+                    <h4 class="section-label text-gold">ONDE ESTAMOS</h4>
+                    <h2 class="locations-title">Atuação em Diversas Regiões do Brasil</h2>
+                    <p class="locations-subtitle">
+                        Atendemos presencialmente e online, oferecendo suporte jurídico especializado em diferentes estados.
+                    </p>
+                </div>
+
+                <div class="map-visual">
+                    <div class="map-svg-container">
+                        <img src="assets/images/brazil_map.png" alt="Mapa do Brasil" class="brazil-map-image">
+                        
+                       <div class="map-pin pin-pa" title="Escritório no Pará">
+                          <div class="pin-pulse"></div>
+                          <i data-lucide="map-pin" size="24" fill="#C69C6D" color="#0A1F4F"></i>
+                          <span class="pin-label">PA</span>
+                       </div>
+                       <div class="map-pin pin-ma" title="Escritório no Maranhão">
+                          <div class="pin-pulse"></div>
+                          <i data-lucide="map-pin" size="24" fill="#C69C6D" color="#0A1F4F"></i>
+                          <span class="pin-label">MA</span>
+                       </div>
+                       <div class="map-pin pin-to" title="Escritório no Tocantins">
+                          <div class="pin-pulse"></div>
+                          <i data-lucide="map-pin" size="24" fill="#C69C6D" color="#0A1F4F"></i>
+                          <span class="pin-label">TO</span>
+                       </div>
+                    </div>
+                </div>
+
+                <div class="locations-actions">
+                    <a href="https://wa.me/5594981019253?text=Olá, gostaria de falar com o advogado da Unidade PA" class="btn btn-gold location-btn">
+                        <div class="btn-icon-box"><i data-lucide="phone" size="20"></i></div>
+                        Escritório no Pará
+                    </a>
+                    <a href="https://wa.me/5594981019253?text=Olá, gostaria de falar com o advogado da Unidade MA" class="btn btn-gold location-btn">
+                        <div class="btn-icon-box"><i data-lucide="phone" size="20"></i></div>
+                        Escritório no Maranhão
+                    </a>
+                    <a href="https://wa.me/5594981019253?text=Olá, gostaria de falar com o advogado da Unidade TO" class="btn btn-gold location-btn">
+                        <div class="btn-icon-box"><i data-lucide="phone" size="20"></i></div>
+                        Escritório no Tocantins
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact">
+            <div class="container contact-container">
+
+                <div class="contact-info">
+                    <h2 class="section-title text-white">Entre em Contato</h2>
+                    <p class="contact-text">
+                        Estamos prontos para atender você com agilidade e compromisso.
+                    </p>
+
+                    <div class="contact-methods">
+                        <div class="method-item">
+                            <i data-lucide="phone" class="method-icon"></i>
+                            <div>
+                                <h4>Telefones / WhatsApp</h4>
+                                <p>(94) 98101-9253</p>
+                                <p>(94) 99100-7841</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/5594981019253" class="btn btn-gold btn-large">
+                        Enviar Mensagem Agora
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container footer-container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <img src="assets/images/uploaded_image_0_1764980792155.png" alt="VMS Vasconcelos Advogados" class="footer-logo-img">
+                        <p class="footer-tagline">
+                            Excelência jurídica com atuação nacional.
+                            <br />
+                            Compromisso com o seu direito.
+                        </p>
+                    </div>
+                    <div class="regional-info">
+                        <div class="regional-header">
+                            <i data-lucide="globe" size="20" color="#C69C6D"></i>
+                            <span class="regional-title"><strong>Atendimento:</strong> Pará | Maranhão | Tocantins | Brasil inteiro (online)</span>
+                        </div>
+
+                        <div class="regional-flags">
+                            <span title="Brasil" style="font-size: 1.5rem;">🇧🇷</span>
+                            <div class="flag-item" title="Pará">
+                                <img src="assets/images/para.png" alt="Bandeira Pará">
+                            </div>
+                            <div class="flag-item" title="Maranhão">
+                                <img src="assets/images/maranhao.svg" alt="Bandeira Maranhão">
+                            </div>
+                            <div class="flag-item" title="Tocantins">
+                                <img src="assets/images/tocantins.png" alt="Bandeira Tocantins">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="separator-footer"></div>
+
+                <div class="footer-copyright">
+                    <p>&copy; 2025 VMS Vasconcelos Advogados. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Scroll To Top -->
+        <button class="scroll-to-top-btn" id="scrollToTopBtn" aria-label="Voltar ao topo">
+            <i data-lucide="arrow-up" size="24" color="#fff"></i>
+        </button>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
 </html>

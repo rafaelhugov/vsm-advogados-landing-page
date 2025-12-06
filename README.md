@@ -1,16 +1,25 @@
-# React + Vite
+# VMS – Vasconcelos Advogados (Static Site)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é o código fonte do site **VMS – Vasconcelos Advogados**, convertido para HTML, CSS e JavaScript estático.
 
-Currently, two official plugins are available:
+## Estrutura do Projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+*   **public_html/**: Contém todos os arquivos do site prontos para serem publicados.
+    *   **index.html**: Página principal.
+    *   **css/style.css**: Folha de estilos completa.
+    *   **js/main.js**: Lógica do site (Menu mobile, Scroll to top).
+    *   **assets/**: Imagens e ícones.
 
-## React Compiler
+## Como Publicar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1.  Pegue todo o conteúdo de dentro da pasta `public_html`.
+2.  Faça o upload para a pasta `public_html` da sua hospedagem (Hostinger, cPanel, etc).
 
-## Expanding the ESLint configuration
+## Desenvolvimento Local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Para visualizar o site no seu computador basta abrir o arquivo `public_html/index.html` no seu navegador, ou usar um servidor simples como o do Python:
+
+```bash
+cd public_html
+python3 -m http.server
+```
