@@ -1,0 +1,198 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    /* Reduced padding slightly */
+    z-index: 1000;
+    transition: all 0.4s ease;
+    background-color: var(--color-blue-deep);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-scrolled {
+    padding: 10px 0;
+    background-color: rgba(10, 31, 79, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* Space between logo and text */
+}
+
+.logo img {
+    height: 60px;
+    /* Slight adjustment to balance with text */
+    transition: height 0.3s ease;
+}
+
+.header-scrolled .logo img {
+    height: 50px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.1;
+}
+
+.logo-title {
+    font-family: var(--font-serif);
+    color: var(--color-white);
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.logo-subtitle {
+    font-family: var(--font-sans);
+    color: var(--color-gold-start);
+    /* Gold color for subtitle */
+    font-size: 0.7rem;
+    letter-spacing: 4px;
+    /* Wide spacing */
+    text-transform: uppercase;
+    margin-left: 2px;
+}
+
+/* Adjust text size on scroll for compactness */
+.header-scrolled .logo-title {
+    font-size: 1.3rem;
+}
+
+.header-scrolled .logo-subtitle {
+    font-size: 0.6rem;
+}
+
+.nav-list {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-list a {
+    color: var(--color-white);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    position: relative;
+}
+
+.nav-list a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: linear-gradient(90deg, var(--color-gold-start), var(--color-gold-end));
+    transition: width 0.3s ease;
+}
+
+.nav-list a:hover::after {
+    width: 100%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.whatsapp-btn {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    /* Pillow shape */
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 968px) {
+    .header-container {
+        padding: 0 15px;
+        /* Ensure padding on sides */
+    }
+
+    .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-blue-deep);
+        padding: 20px;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+        transition: clip-path 0.4s ease-in-out;
+    }
+
+    .nav-open {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        border-bottom: 1px solid rgba(198, 156, 109, 0.3);
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+        margin-left: 10px;
+    }
+
+    .whatsapp-btn {
+        padding: 10px;
+        /* Square-ish button for icon only */
+        border-radius: 50%;
+    }
+
+    .whatsapp-btn span {
+        display: none;
+        /* Hide text */
+    }
+
+    .whatsapp-btn svg {
+        margin-right: 0 !important;
+        /* Remove margin from icon */
+    }
+
+    /* Mobile adjustments for logo text */
+    .logo-wrapper {
+        gap: 10px;
+    }
+
+    .logo-title {
+        font-size: 1rem;
+        /* Smaller font */
+    }
+
+    .logo-subtitle {
+        font-size: 0.5rem;
+    }
+
+    .logo img {
+        height: 40px;
+        /* Smaller logo */
+    }
+}

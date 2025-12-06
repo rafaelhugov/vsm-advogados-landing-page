@@ -1,0 +1,115 @@
+:root {
+  --color-blue-deep: #0A1F4F;
+  --color-gold-start: #C69C6D;
+  --color-gold-end: #E3C28C;
+  --color-white: #FFFFFF;
+  --color-gray-light: #E7E8EC;
+  --color-gray-text: #D4D6DE;
+
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  --spacing-section: 80px;
+  --spacing-container: 1200px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-white);
+  color: var(--color-blue-deep);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.3s ease;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 4px;
+  /* Slight roundness for premium feel */
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: var(--spacing-container);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(90deg, var(--color-gold-start), var(--color-gold-end));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.bg-blue-deep {
+  background-color: var(--color-blue-deep);
+  color: var(--color-white);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+}
+
+.btn-gold {
+  background: linear-gradient(90deg, var(--color-gold-start), var(--color-gold-end));
+  color: var(--color-blue-deep);
+}
+
+.btn-gold:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.btn-outline-gold {
+  border: 1px solid var(--color-gold-start);
+  color: var(--color-gold-start);
+  background: transparent;
+}
+
+.btn-outline-gold:hover {
+  background: var(--color-gold-start);
+  color: var(--color-blue-deep);
+}
+
+section {
+  padding: var(--spacing-section) 0;
+}

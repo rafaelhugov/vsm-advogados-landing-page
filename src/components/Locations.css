@@ -1,0 +1,220 @@
+.locations {
+    background-color: var(--color-blue-deep);
+    background: linear-gradient(180deg, var(--color-blue-deep) 0%, #05102a 100%);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+    color: var(--color-white);
+}
+
+.locations-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.text-gold {
+    color: var(--color-gold-start);
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.locations-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.locations-subtitle {
+    color: var(--color-gray-text);
+    max-width: 700px;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+}
+
+/* Map Visual Styled to look "Tech/Premium" */
+.map-visual {
+    width: 100%;
+    max-width: 600px;
+    /* Square container */
+    height: 600px;
+    margin: 0 auto 50px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-svg-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background: radial-gradient(circle at center, rgba(10, 31, 79, 1) 20%, rgba(10, 31, 79, 0) 70%);
+    border-radius: 10px;
+    /* Slight roundness but mostly square */
+    border: 1px solid rgba(198, 156, 109, 0.1);
+    box-shadow: 0 0 50px rgba(10, 31, 79, 0.5);
+    overflow: hidden;
+}
+
+/* Simulated Brasil Shape using CSS or SVG if avail */
+.brazil-map-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.15;
+    /* Subtle background */
+    filter: brightness(0) invert(1);
+    /* Ensure it's white/light against dark bg */
+}
+
+@keyframes spin {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+.map-pin {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.map-pin:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+.pin-pulse {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 15px;
+    /* Smaller pulse base */
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(198, 156, 109, 0.4);
+    animation: pulse 2s infinite;
+    z-index: -1;
+    box-shadow: 0 0 10px rgba(198, 156, 109, 0.6);
+}
+
+.pin-label {
+    margin-top: 5px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--color-gold-start);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes pulse {
+    0% {
+        transform: translate(-50%, -50%) scale(0.8);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0;
+    }
+}
+
+/* Positioning Pins roughly relative to the image coordinate system */
+/* Adjustments for image placement */
+.pin-pa {
+    top: 30%;
+    left: 55%;
+}
+
+/* Pará */
+.pin-ma {
+    top: 32%;
+    left: 65%;
+}
+
+/* Maranhão */
+.pin-to {
+    top: 45%;
+    left: 60%;
+}
+
+/* Tocantins */
+
+
+.locations-actions {
+    display: flex;
+    /* Changed from grid to flex for centering if few items, or grid if many */
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.location-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* More gap */
+    text-align: left;
+    /* Align text left */
+    padding: 15px 25px;
+    /* Bigger padding */
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: linear-gradient(135deg, var(--color-gold-start), var(--color-gold-end));
+    transition: all 0.3s ease;
+}
+
+.location-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(198, 156, 109, 0.4);
+}
+
+.btn-icon-box {
+    background: rgba(10, 31, 79, 0.1);
+    /* Subtle dark bg for icon */
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .locations-title {
+        font-size: 1.8rem;
+    }
+
+    .map-visual {
+        height: 300px;
+    }
+
+    .locations-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .location-btn {
+        width: 100%;
+        max-width: 100%;
+    }
+}
